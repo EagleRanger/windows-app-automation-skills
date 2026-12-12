@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "title": "Windows 办公软件自动化 Skill 合集与索引",
-  "updated": "2026-11-02",
-  "release": "https://github.com/EagleRanger/windows-app-automation-skills/releases/tag/v1.1.1",
-  "archive": "https://github.com/EagleRanger/windows-app-automation-skills/releases/download/v1.1.1/windows-office-automation-skills-v1.1.1-20261029.zip",
-  "version": "1.1.1",
+  "updated": "2026-12-12",
+  "release": "https://github.com/EagleRanger/windows-app-automation-skills/releases/tag/v1.1.2",
+  "archive": "https://github.com/EagleRanger/windows-app-automation-skills/releases/download/v1.1.2/windows-office-automation-skills-v1.1.2-20261212.zip",
+  "version": "1.1.2",
   "skill_count": 13,
-  "skill_count_scope": "existing v1.1.1 bundle; standalone-only additions are not included",
+  "skill_count_scope": "13 skills, plus a separate Obsidian archive",
   "categories": {
     "GIS自动化": [
       "https://github.com/EagleRanger/ovital-local-automation-skill",
@@ -29,8 +29,10 @@
       "title": "GIS / 奥维地图",
       "category": "GIS自动化",
       "repository": "https://github.com/EagleRanger/ovital-local-automation-skill",
-      "distribution": "standalone-only; not in v1.1.1 bundle",
-      "skills": ["ovital-local-automation"]
+      "distribution": "standalone-only",
+      "skills": [
+        "ovital-local-automation"
+      ]
     },
     {
       "title": "GIS / ArcGIS Pro",
@@ -38,7 +40,8 @@
       "repository": "https://github.com/EagleRanger/arcgis-pro-local-automation-skill",
       "skills": [
         "arcgis-pro-local-automation"
-      ]
+      ],
+      "bundle_source_tag": "v0.1.2"
     },
     {
       "title": "WPS 控制与报告",
@@ -46,7 +49,8 @@
       "skills": [
         "wps-local-sync",
         "wps-report-workflow"
-      ]
+      ],
+      "bundle_source_tag": "v1.0.1"
     },
     {
       "title": "Photoshop 控制与图层",
@@ -55,21 +59,24 @@
         "photoshop-local-automation",
         "photoshop-ai-layer-production",
         "photoshop-raster-to-layered-psb"
-      ]
+      ],
+      "bundle_source_tag": "v1.0.1"
     },
     {
       "title": "Chrome 受管浏览器",
       "repository": "https://github.com/EagleRanger/chrome-local-automation-skill",
       "skills": [
         "chrome-local-automation"
-      ]
+      ],
+      "bundle_source_tag": "v1.0.1"
     },
     {
       "title": "建筑学长网页生图",
       "repository": "https://github.com/EagleRanger/jianzhuxuezhang-image-skill",
       "skills": [
         "jianzhuxuezhang-image"
-      ]
+      ],
+      "bundle_source_tag": "v1.0.1"
     },
     {
       "title": "PPT Master 景观文本增强版",
@@ -78,7 +85,7 @@
         "ppt-master"
       ],
       "bundle_snapshot": "2026-10-13",
-      "note": "本合集新快照，不能把独立仓较早的 Release 当成同版本。"
+      "note": "沿用原合集快照。独立项目另行发布。"
     },
     {
       "title": "图册与报告范本复刻",
@@ -87,13 +94,14 @@
       "skills": [
         "report-template-replication"
       ],
-      "skill_version": "1.1.0"
+      "skill_version": "1.1.1"
     },
     {
       "title": "Obsidian 本地知识库",
       "repository": "https://github.com/EagleRanger/obsidian-vault-setup",
       "distribution": "nested original archive",
-      "archive_in_bundle": "existing-releases/Obsidian-Vault-Setup-2026.08.14.zip"
+      "archive_in_bundle": "existing-releases/obsidian-vault-setup-v1.0.1-20261212.zip",
+      "tag": "v1.0.1"
     }
   ]
 }

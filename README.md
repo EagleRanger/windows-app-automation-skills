@@ -1,12 +1,10 @@
 # Windows 办公软件自动化 Skill 合集与项目索引
 
-集中下载办公软件控制、图册/报告、景观 PPT 和 Obsidian 配置。当前 **v1.1.1** 包含 **13 个可安装的独立 Skill**，并保留 1 个 Obsidian 安装附件。各工具继续按独立目录和自己的依赖运行；本主分支保留轻量目录与分发说明。
+[下载最新正式版完整安装 ZIP](https://github.com/EagleRanger/windows-app-automation-skills/releases/latest) · [全部发布记录](https://github.com/EagleRanger/windows-app-automation-skills/releases)
 
-**[下载完整 Skill ZIP](https://github.com/EagleRanger/windows-app-automation-skills/releases/download/v1.1.1/windows-office-automation-skills-v1.1.1-20261029.zip)** · [查看本次发布](https://github.com/EagleRanger/windows-app-automation-skills/releases/tag/v1.1.1)
+**v1.1.2 分发说明**　在 13 个原有 Skill 中同步 8 个组件，涉及 WPS、Photoshop、ArcGIS Pro、Chrome 和建筑学长。图册复刻新增合成回执示例。内附 Obsidian v1.0.1 原始 ZIP。CAD 的三个目录和 PPT Master 快照保持 v1.1.1 合集中的原文件。 主分支只提供索引，使用发布页明确命名的安装包。若最新正式版仍显示旧版本，请按对应版本的安装说明操作。
 
-本次同步 CAD / 天正 v1.1.1：随批量标注 Skill 提供公式、规划器、原生模块和控制执行源码，保留精确文档绑定与后台优先约束。完整命令仍为验证候选，新机器需自行配置正版软件、编译引用和真实任务输入。其余 10 个 Skill 与 Obsidian 附件保持原快照，不借本次 CAD 更新改动。
-
-解压后运行 `powershell -ExecutionPolicy Bypass -File .\install.ps1 -All`，或只选择需要的 Skill。安装器复制 Skill，不自动覆盖不同的已有版本；软件本体、账号、Python 环境和其他依赖按各目录说明配置。
+先在解压目录运行 `python -B verify_distribution.py`，再用 PowerShell 7 运行 `pwsh -File .\install.ps1 -Skill wps-local-sync -WhatIf` 预览。按需替换组件名，确认后去掉 `-WhatIf`。全选用 `-All`。安装器先检查全部所选项，遇到冲突停止。升级前备份并移出需更新的旧组件，回滚时移出新组件并恢复备份。保留本机配置，单独合并自定义文件。
 
 ## 工具目录
 
@@ -14,13 +12,13 @@
 | --- | --- | --- |
 | CAD / 天正图纸校审与标注 | [独立项目](https://github.com/EagleRanger/tianzheng-cad-automation-skills)，3 个 Skill | v1.1.1 含标注执行源码，也可从原项目下载 |
 | GIS / ArcGIS Pro 控制 | [独立项目](https://github.com/EagleRanger/arcgis-pro-local-automation-skill)，1 个 Skill | 随合集，也可从原项目下载 |
-| GIS / 奥维地图后台自动化 | [独立项目](https://github.com/EagleRanger/ovital-local-automation-skill)，`ovital-local-automation` | 独立下载；不在旧 v1.1.1 合集 ZIP 内 |
+| GIS / 奥维地图后台自动化 | [独立项目](https://github.com/EagleRanger/ovital-local-automation-skill)，`ovital-local-automation` | 独立下载；单独维护 |
 | WPS 控制与报告排版 | [独立项目](https://github.com/EagleRanger/wps-local-automation-skills)，2 个 Skill | 随合集，也可从原项目下载 |
 | Photoshop 控制与图层生产 | [独立项目](https://github.com/EagleRanger/photoshop-local-automation-skills)，3 个 Skill | 随合集，也可从原项目下载 |
 | Chrome 受管浏览器 | [独立项目](https://github.com/EagleRanger/chrome-local-automation-skill)，1 个 Skill | 随合集，也可从原项目下载 |
 | 建筑学长网页生图 | [独立项目](https://github.com/EagleRanger/jianzhuxuezhang-image-skill)，1 个 Skill | 随合集，也可从原项目下载 |
-| **PPT Master 景观文本增强版** | [原项目](https://github.com/EagleRanger/ppt-master-landscape-text-enhanced)，`ppt-master` | **本合集内为截至 2026-10-13 的新快照**；原独立 Release 的日期/版本可能较早 |
-| **图册与报告范本复刻** | `report-template-replication`，1 个自包含 Skill | **本次随合集首次分发，可单独安装此目录** |
+| **PPT Master 景观文本增强版** | [原项目](https://github.com/EagleRanger/ppt-master-landscape-text-enhanced)，`ppt-master` | **本合集内沿用 2026-10-13 的快照**；原独立 Release 的日期/版本可能较早 |
+| **图册与报告范本复刻** | `report-template-replication`，1 个自包含 Skill | **随合集分发，可单独安装此目录** |
 | Obsidian 本地知识库 | [独立项目](https://github.com/EagleRanger/obsidian-vault-setup) | 独立原发布 ZIP 随包附带，按其说明安装 |
 
 图册与 PPT 都已直接放入 ZIP 的 `skills/` 下；不用再从附件拆第二层 PPT 包。CAD 的已有算法与执行源码放在批量标注 Skill 的 `runtime/`，不附作者私有图纸、状态和商业软件。新机器的实际软件连接、字体与渲染仍需接收方验证。
@@ -30,7 +28,7 @@
 - [奥维地图自动化](https://github.com/EagleRanger/ovital-local-automation-skill)：Windows 官方消息接口后台控制、收藏夹与几何读写、KML/KMZ、影像缓存导出、道路封面及外扩/合并/裁切/差集。普通几何计算使用 Shapely/pyproj，不强制依赖 ArcGIS 进程或许可。
 - [ArcGIS Pro 自动化](https://github.com/EagleRanger/arcgis-pro-local-automation-skill)：ArcGIS Pro 的本地连接、工程/图层控制和对应 GIS 工作流，依赖其自身环境。
 
-这是两个独立项目的分类索引，不把其中一个装进另一个目录。奥维为本次新增独立项目；上方旧合集 ZIP 仍是原13个 Skill 的快照，不声称已经收录新奥维包。按对应仓库入口下载最新版本。
+这是两个独立项目的分类索引，不把其中一个装进另一个目录。奥维单独发布，未收录在合集内。按对应仓库入口下载最新版本。
 
 ## 本次范围
 
