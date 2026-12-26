@@ -2,7 +2,11 @@
 
 [下载最新正式版完整安装 ZIP](https://github.com/EagleRanger/windows-app-automation-skills/releases/latest) · [全部发布记录](https://github.com/EagleRanger/windows-app-automation-skills/releases)
 
-**v1.1.2 分发说明**　在 13 个原有 Skill 中同步 8 个组件，涉及 WPS、Photoshop、ArcGIS Pro、Chrome 和建筑学长。图册复刻新增合成回执示例。内附 Obsidian v1.0.1 原始 ZIP。CAD 的三个目录和 PPT Master 快照保持 v1.1.1 合集中的原文件。 主分支只提供索引，使用发布页明确命名的安装包。若最新正式版仍显示旧版本，请按对应版本的安装说明操作。
+**v1.1.3 分发说明**　本版保留 13 个可安装 Skill。图册复刻和 WPS 报告共用新版回执检查器，核对演示文稿或 PDF 的实际页数、证据所属版本和整页复用条件。PPT Master 将默认文字样式、起始页码等全局变动计入重渲染范围。旧快照需重新生成并全量复核。另补充照片留白、叠字对比度与保留原图颜色的检查方法。Photoshop 增加原生文字图层核对和换图比例、边界及来源检查。ArcGIS Pro 补充图层换源后重开核对数据集与坐标系的步骤，插件和接口不变。Obsidian v1.0.1 附件和 CAD 组件保持原样。
+
+本次完成离线文件校验、合成案例、模拟接口和安装预览。未执行实际安装、软件连接、真实文档渲染或视觉验收。PDF 计页需 pypdf 或 PyMuPDF。仅凭 DOCX 无法确定物理页数，请核对实际导出件。
+
+主分支只提供索引，使用发布页明确命名的安装包。若最新正式版仍显示旧版本，请按对应版本的安装说明操作。
 
 先在解压目录运行 `python -B verify_distribution.py`，再用 PowerShell 7 运行 `pwsh -File .\install.ps1 -Skill wps-local-sync -WhatIf` 预览。按需替换组件名，确认后去掉 `-WhatIf`。全选用 `-All`。安装器先检查全部所选项，遇到冲突停止。升级前备份并移出需更新的旧组件，回滚时移出新组件并恢复备份。保留本机配置，单独合并自定义文件。
 
@@ -17,7 +21,7 @@
 | Photoshop 控制与图层生产 | [独立项目](https://github.com/EagleRanger/photoshop-local-automation-skills)，3 个 Skill | 随合集，也可从原项目下载 |
 | Chrome 受管浏览器 | [独立项目](https://github.com/EagleRanger/chrome-local-automation-skill)，1 个 Skill | 随合集，也可从原项目下载 |
 | 建筑学长网页生图 | [独立项目](https://github.com/EagleRanger/jianzhuxuezhang-image-skill)，1 个 Skill | 随合集，也可从原项目下载 |
-| **PPT Master 景观文本增强版** | [原项目](https://github.com/EagleRanger/ppt-master-landscape-text-enhanced)，`ppt-master` | **本合集内沿用 2026-10-13 的快照**；原独立 Release 的日期/版本可能较早 |
+| **PPT Master 景观文本增强版** | [原项目](https://github.com/EagleRanger/ppt-master-landscape-text-enhanced)，`ppt-master` | 基于 2026-10-13 快照，补入重渲染判断、回归测试和照片叠字说明。独立版另行维护 |
 | **图册与报告范本复刻** | `report-template-replication`，1 个自包含 Skill | **随合集分发，可单独安装此目录** |
 | Obsidian 本地知识库 | [独立项目](https://github.com/EagleRanger/obsidian-vault-setup) | 独立原发布 ZIP 随包附带，按其说明安装 |
 
