@@ -2,9 +2,9 @@
 
 [下载最新正式版完整安装 ZIP](https://github.com/EagleRanger/windows-app-automation-skills/releases/latest) · [全部发布记录](https://github.com/EagleRanger/windows-app-automation-skills/releases)
 
-**v1.1.3 分发说明**　本版保留 13 个可安装 Skill。图册复刻和 WPS 报告共用新版回执检查器，核对演示文稿或 PDF 的实际页数、证据所属版本和整页复用条件。PPT Master 将默认文字样式、起始页码等全局变动计入重渲染范围。旧快照需重新生成并全量复核。另补充照片留白、叠字对比度与保留原图颜色的检查方法。Photoshop 增加原生文字图层核对和换图比例、边界及来源检查。ArcGIS Pro 补充图层换源后重开核对数据集与坐标系的步骤，插件和接口不变。Obsidian v1.0.1 附件和 CAD 组件保持原样。
+**v1.1.4 分发说明**　WPS 和报告范本复刻共用新版题名检查器。Photoshop 增加图层交付核对，ArcGIS Pro 增加图层数据源检查，建筑学长增加任务回读和 PNG 校验。其余 7 个组件保持原快照。
 
-本次完成离线文件校验、合成案例、模拟接口和安装预览。未执行实际安装、软件连接、真实文档渲染或视觉验收。PDF 计页需 pypdf 或 PyMuPDF。仅凭 DOCX 无法确定物理页数，请核对实际导出件。
+共 13 个可选装 Skill。已核对分发清单，在隔离目录安装并回滚本次更新的 6 个组件。实机连接、生产文档和出图需在使用环境复核。
 
 主分支只提供索引，使用发布页明确命名的安装包。若最新正式版仍显示旧版本，请按对应版本的安装说明操作。
 
